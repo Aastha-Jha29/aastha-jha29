@@ -34,11 +34,18 @@
 
 ### 📊 GitHub Activity & Streak Analytics
 
-![GitHub Streak Stats](https://streak-stats.demolab.com?user=aastha-jha29&theme=rose)
+### 📊 GitHub Activity & Metrics
 
-![Aastha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aastha-jha29&theme=xcode&color=e04b82&line=e04b82&point=f43f5e&area=true&hide_border=true" width="100%" alt="Aastha's GitHub Contribution Graph" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose)
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub_Status-Building_Daily-22c55e?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Core_Languages-C_%7C_C++_%7C_Python-e04b82?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5_%7C_CSS3-1572B6?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Version_Control-Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
