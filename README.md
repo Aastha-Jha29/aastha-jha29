@@ -31,11 +31,13 @@
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose_pine&hide_border=true&title_color=e04b82&icon_color=e04b82" height="155" alt="Aastha's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose_pine&hide_border=true&title_color=e04b82" height="155" alt="Top Languages" />
+  <a href="https://github.com/aastha-jha29">
+    <img src="https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=buefy&hide_border=false&border_color=f8cde0&title_color=b82b64&icon_color=e04b82&bg_color=fdf7fa" alt="Aastha's GitHub Stats" />
+  </a>
+  <a href="https://github.com/aastha-jha29">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=buefy&hide_border=false&border_color=f8cde0&title_color=b82b64&bg_color=fdf7fa" alt="Top Languages" />
+  </a>
 </p>
-
----
 
 ### 🌐 Connect With Me
 
