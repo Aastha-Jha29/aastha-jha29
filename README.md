@@ -56,18 +56,12 @@
 ### 📊 GitHub Activity & Streak Analytics
 
 <p align="center">
-  <a href="https://github.com/aastha-jha29">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aastha-jha29&theme=rose&hide_border=false&border=f8cde0&stroke=f8cde0&ring=e04b82&fire=e04b82&currStreakLabel=b82b64" alt="GitHub Streak" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=aastha-jha29&theme=rose&hide_border=false&border=f8cde0&stroke=f8cde0&ring=e04b82&fire=e04b82&currStreakLabel=b82b64" alt="GitHub Streak Stats" width="85%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/aastha-jha29">
-    <img src="https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82&icon_color=e04b82" height="165" alt="Aastha's GitHub Stats" />
-  </a>
-  <a href="https://github.com/aastha-jha29">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82" height="165" alt="Top Languages" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82&icon_color=e04b82" width="48%" alt="Aastha's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82" width="48%" alt="Top Languages" />
 </p>
 
 ---
@@ -79,12 +73,12 @@
     <td width="50%" align="center">
       <h3>🌸 <a href="https://aastha-jha29.github.io/my.portfolio/">Personal Portfolio Website</a></h3>
       <p>Interactive, soft aesthetic personal portfolio showcasing academic coursework, projects, and contact info.</p>
-      <img src="https://img.shields.io/badge/HTML5-CSS3-JavaScript-e04b82?style=flat-square" />
+      <img src="https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20JS-e04b82?style=for-the-badge" alt="Web Stack" />
     </td>
     <td width="50%" align="center">
       <h3>💻 <a href="https://github.com/aastha-jha29/C-Programming-Fundamentals">C & C++ Programming Fundamentals</a></h3>
       <p>Comprehensive repository covering procedural C, pointers, memory allocation, structures, and C++ OOP.</p>
-      <img src="https://img.shields.io/badge/C-C++-OOP-9d65c9?style=flat-square" />
+      <img src="https://img.shields.io/badge/Stack-C%20%7C%20C%2B%2B%20%7C%20OOP-9d65c9?style=for-the-badge" alt="C Stack" />
     </td>
   </tr>
 </table>
