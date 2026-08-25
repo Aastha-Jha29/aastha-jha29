@@ -1,96 +1,62 @@
-<div align="center">
+# ✨ Aastha Jha ✨
+### 🌸 Building Ideas Into Reality • B.Tech CSE Student 🌸
 
-  <!-- 🌟 Glowing Wavy Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2,3&animation=twinkling&height=240&section=header&text=✨%20Aastha%20Jha%20✨&fontSize=56&fontColor=ffffff&desc=🌸%20Building%20Ideas%20Into%20Reality%20%E2%80%A2%20B.Tech%20CSE%20🌸&descSize=22&descAlignY=70&descAlign=50&fontAlignY=40" width="100%" alt="Aastha Jha Banner"/>
+![Aastha Jha Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2,3&animation=twinkling&height=220&section=header&text=✨%20Aastha%20Jha%20✨&fontSize=52&fontColor=ffffff&desc=🌸%20Building%20Ideas%20Into%20Reality%20%E2%80%A2%20B.Tech%20CSE%20🌸&descSize=20&descAlignY=70&descAlign=50&fontAlignY=40)
 
-  <!-- ⌨️ Multi-Color Typing Animation -->
-  <p align="center">
-    <a href="https://aastha-jha29.github.io/my.portfolio/">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=E04B82&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%E2%9C%A8+B.Tech+Computer+Science+Engineering+Student;%F0%9F%92%BB+Passionate+C+%2F+C%2B%2B+%26+Python+Developer;%F0%9F%8C%B8+Web+Designer+%26+Creative+Problem+Solver;%F0%9F%9A%80+Aspiring+Tech+Entrepreneur+%26+Leader" alt="Typing Animation" />
-    </a>
-  </p>
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=E04B82&center=true&vCenter=true&multiline=false&width=700&height=45&lines=%E2%9C%A8+B.Tech+Computer+Science+Engineering+Student;%F0%9F%92%BB+Passionate+C+%2F+C%2B%2B+%26+Python+Developer;%F0%9F%8C%B8+Web+Designer+%26+Creative+Problem+Solver;%F0%9F%9A%80+Aspiring+Tech+Entrepreneur+%26+Leader)
 
-  <!-- 🌐 Glowing Action Buttons -->
-  <p align="center">
-    <a href="https://aastha-jha29.github.io/my.portfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/🌸_Live_Portfolio_Website-Visit_Now-ff69b4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/aastha-jha-92a1b242b" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:aasthajha406@gmail.com">
-      <img src="https://img.shields.io/badge/Email_Me-Direct_Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+---
 
-</div>
+### 🌐 Quick Links & Profiles
+[![Portfolio](https://img.shields.io/badge/🌸_Live_Portfolio-Visit_Website-ff69b4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aastha-jha29.github.io/my.portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aastha-jha-92a1b242b)
+[![Email](https://img.shields.io/badge/Email-Direct_Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aasthajha406@gmail.com)
 
 ---
 
 ### 🏆 GitHub Achievements & Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aastha-jha29&theme=rose&column=7&margin-w=10&margin-h=10&no-bg=false&no-frame=false" alt="Aastha's GitHub Trophies" />
-</p>
+![Aastha's GitHub Trophies](https://github-profile-trophy.vercel.app/?username=aastha-jha29&theme=rose&column=7&margin-w=10&margin-h=10&no-bg=false&no-frame=false)
 
 ---
 
-### 🛠️ Tech Stack & Dynamic Skill Icons
+### 🛠️ Languages & Tools
+![Tech Skills Icons](https://skillicons.dev/icons?i=c,cpp,py,html,css,git,github,vscode,windows&theme=light&perline=9)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,git,github,vscode,windows&theme=light&perline=9" alt="Tech Skills Icons" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
-</p>
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![MS Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 
 ---
 
 ### 📊 GitHub Activity & Streak Analytics
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aastha-jha29&theme=rose&hide_border=false&border=f8cde0&stroke=f8cde0&ring=e04b82&fire=e04b82&currStreakLabel=b82b64" alt="GitHub Streak Stats" width="85%" />
-</p>
+![GitHub Streak Stats](https://streak-stats.demolab.com?user=aastha-jha29&theme=rose)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82&icon_color=e04b82" width="48%" alt="Aastha's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose&hide_border=false&border_color=f8cde0&title_color=e04b82" width="48%" alt="Top Languages" />
-</p>
+![Aastha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aastha-jha29&show_icons=true&theme=rose)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aastha-jha29&layout=compact&theme=rose)
 
 ---
 
 ### 📌 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <h3>🌸 <a href="https://aastha-jha29.github.io/my.portfolio/">Personal Portfolio Website</a></h3>
-      <p>Interactive, soft aesthetic personal portfolio showcasing academic coursework, projects, and contact info.</p>
-      <img src="https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20JS-e04b82?style=for-the-badge" alt="Web Stack" />
-    </td>
-    <td width="50%" align="center">
-      <h3>💻 <a href="https://github.com/aastha-jha29/C-Programming-Fundamentals">C & C++ Programming Fundamentals</a></h3>
-      <p>Comprehensive repository covering procedural C, pointers, memory allocation, structures, and C++ OOP.</p>
-      <img src="https://img.shields.io/badge/Stack-C%20%7C%20C%2B%2B%20%7C%20OOP-9d65c9?style=for-the-badge" alt="C Stack" />
-    </td>
-  </tr>
-</table>
+| Project Name | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🌸 **[Personal Portfolio Website](https://aastha-jha29.github.io/my.portfolio/)** | Interactive personal website showcasing coursework, projects, and contact info. | ![HTML5/CSS3](https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20JS-e04b82?style=flat-square) |
+| 💻 **[C & C++ Programming Fundamentals](https://github.com/aastha-jha29/C-Programming-Fundamentals)** | Repository covering procedural C, pointers, memory allocation, structures, and C++ OOP. | ![C/C++](https://img.shields.io/badge/Stack-C%20%7C%20C%2B%2B%20%7C%20OOP-9d65c9?style=flat-square) |
 
 ---
 
 ### 📈 Profile Views & Status
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aastha-jha29&label=Profile%20Views&color=e04b82&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Open_to-Engineering_Internships_%26_Collaborations-22c55e?style=for-the-badge" alt="Open to Internships" />
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=aastha-jha29&label=Profile%20Views&color=e04b82&style=for-the-badge)
+![Open to Internships](https://img.shields.io/badge/Open_to-Engineering_Internships_%26_Collaborations-22c55e?style=for-the-badge)
+
+---
 
 <div align="center">
   <sub>🌸 <i>"Turning logic into software, and ideas into reality."</i> — <b>Aastha Jha</b> ✨</sub>
