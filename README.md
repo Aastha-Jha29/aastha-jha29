@@ -4,7 +4,8 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=E04B82&center=false&vCenter=true&multiline=false&width=650&height=40&lines=✨+B.Tech+Computer+Science+Engineering+Student;💻+C+%2F+C%2B%2B+%26+Python+Programming;🌸+Web+Development+%26+Creative+UI+Design;🚀+Aspiring+Tech+Entrepreneur+%26+Leader)](https://aastha-jha29.github.io/my.portfolio/)
 
----
+---             
+
 
 ### 🌐 Quick Connect & Links
 
